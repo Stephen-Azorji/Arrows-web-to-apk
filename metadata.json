@@ -1,0 +1,6 @@
+{
+  "name": "ARROWS",
+  "description": "A tactile mobile-first maze puzzle game where you guide directional arrows through obstacles and clear the board across 100+ levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
